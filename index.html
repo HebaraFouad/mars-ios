@@ -15,16 +15,19 @@ code{display:block;word-break:break-all;font-size:12.5px;color:#a89a95;margin-to
 small{color:#8a7b76}
 </style></head><body><main>
 <div class="hd"><img src="icon.png" alt=""><div><h1>Mars</h1><p class="sub">Films, séries et animés — iPhone et iPad</p></div></div>
-<div class="card"><h2><span class="n">1</span>Une app pour signer</h2>
-<p>Mars ne passe pas par l'App Store. Il faut une app qui installe les fichiers IPA : <b>KSign</b>, ESign, AltStore ou SideStore. Si tu en as déjà une, passe à l'étape 2.</p></div>
-<div class="card"><h2><span class="n">2</span>Installer Mars</h2>
-<p>Le plus simple : ajoute la source Mars dans ton app. Elle te proposera aussi chaque nouvelle version.</p>
-<button class="btn" id="copy">Copier l'adresse de la source</button>
+<div class="card"><h2><span class="n">1</span>Installer AltStore</h2>
+<p>Mars s'installe avec <b>AltStore</b>, gratuit. Il faut un ordinateur (Mac ou PC) une seule fois : AltServer y installe AltStore sur ton iPhone ou ton iPad.</p>
+<a class="btn alt" href="https://altstore.io">Télécharger AltStore (altstore.io)</a>
+<p><small>Garde AltServer ouvert sur l'ordinateur et l'iPhone sur le même Wi-Fi : AltStore renouvelle Mars tout seul tous les 7 jours.</small></p></div>
+<div class="card"><h2><span class="n">2</span>Ajouter Mars</h2>
+<p>Sur l'iPhone ou l'iPad où AltStore est installé, touche ce bouton : AltStore ajoute la source Mars. Ensuite, touche <b>Mars</b> puis <b>Obtenir</b>.</p>
+<a class="btn" href="altstore://source?url=https://github.com/HebaraFouad/mars-ios/releases/latest/download/source.json">Ajouter Mars à AltStore</a>
+<p style="margin-top:14px">Le bouton ne marche pas ? Dans AltStore → Sources → +, colle cette adresse :</p>
+<button class="btn alt" id="copy">Copier l'adresse de la source</button>
 <code id="src">https://github.com/HebaraFouad/mars-ios/releases/latest/download/source.json</code>
-<p style="margin-top:14px">Ou télécharge le fichier et ouvre-le avec ton app (Partager → KSign) :</p>
-<a class="btn alt" href="https://github.com/HebaraFouad/mars-ios/releases/latest/download/Mars.ipa">Télécharger Mars.ipa</a></div>
+<p style="margin-top:14px"><small>Avec SideStore ou KSign, la même adresse marche aussi. Fichier direct : <a href="https://github.com/HebaraFouad/mars-ios/releases/latest/download/Mars.ipa" style="color:#e8673d">Mars.ipa</a></small></p></div>
 <div class="card"><h2><span class="n">3</span>C'est tout</h2>
-<p>Ouvre Mars et connecte-toi avec ton compte Stremio. L'interface se met à jour toute seule (Réglages → Mises à jour automatiques).</p></div>
+<p>Ouvre Mars et connecte-toi avec ton compte Stremio. L'interface se met à jour toute seule ; AltStore propose les nouvelles versions de l'app.</p></div>
 <small>Fichiers d'installation uniquement. Aucune clé ni aucun compte n'est inclus.</small>
 <script>document.getElementById('copy').onclick=function(){var t=document.getElementById('src').textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){document.getElementById('copy').textContent='Adresse copiée ✓'},function(){prompt('Copie cette adresse :',t)})};</script>
 </main></body></html>
